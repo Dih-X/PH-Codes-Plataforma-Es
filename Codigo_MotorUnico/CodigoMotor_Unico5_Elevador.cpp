@@ -31,7 +31,7 @@ Estado estado = IDLE;
 const float VEL_MAX = 800.0;
 const float ACEL = 400.0;
 
-long passosX = 10000;  //dist. movimento -- 200 passos = 1 volta //140
+long passosX = 13100;  //dist. movimento -- 200 passos = 1 volta //140
 //long passosZ = 1600;
 
 unsigned long tempoEsperaZ = 0;
